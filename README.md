@@ -1,5 +1,3 @@
-About Me
-
 Data Engineer with a strong background in banking and financial data, focused on building scalable data pipelines, cloud-based data solutions and automated ETL/ELT processes.
 
 Technical Focus:
